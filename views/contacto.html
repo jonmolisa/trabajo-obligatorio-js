@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>RelaxSolutions</title>
+    <!--Favicon-->
+    <link rel="icon" type="image/x-ico" href="./favicon.ico">
+    <!--CSS-->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="../styles/styles.css">
+    <!--cdn-Font-awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+
+<body>
+    <!--NAV-->
+    <nav class="navigationBar" id="begynnelse">
+        <a style="float:none;" target="_blank"
+            href="https://booking.setmore.com/scheduleappointment/c32927dd-923a-499d-b5cf-c724eda77c30">
+            <div class="logo">
+                <div class="relax">
+                    Relax
+                </div>
+                <div class="solution">
+                    Solutions
+                </div>
+            </div>
+        </a>
+
+        <input class="menu-btn" type="checkbox" id="menu-btn">
+        <label class="menu-icon" for="menu-btn"><span class="nav-icon"></span></label>
+        <ul class="navigationBarList">
+            <li>
+                <a href="../index.html">Inicio</a>
+            </li>
+
+            <li>
+                <a href="./galeria.html">Galeria</a>
+            </li>
+
+            <li>
+                <a href="./presupuesto.html">Presupuesto</a>
+            </li>
+            <li>
+                <a href="#" class="activo">Contacto</a>
+            </li>
+        </ul>
+
+
+
+    </nav>
+    <!--HEADER-->
+
+    <!--MAIN-->
+    <main class="mainContacto">
+        <div>
+            <div id="cajaMap">
+
+            </div>
+            <div class="direccion">
+                <p>Direccion</p>
+                <p>Kongeveien Nr:23. Sofiamyr. Oslo</p>
+                <p>Zip:82726</p>
+                <p>relaxsolutions@gmail.com</p>
+            </div>
+        </div>
+
+        <form id="contacto" name="contacto" action="procesar.php" method="post">
+            <!--Datos personales-->
+            <fieldset>
+                <legend>Contacta con nosotros</legend>
+                <div class="formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="nombre" placeholder="Escriba su nombre">
+                </div>
+                <div class="formulario">
+                    <label for="apellidos">Apellidos:</label>
+                    <input type="text" name="apellidos" id="apellidos" placeholder="Escriba su apelllidos">
+                </div>
+                <div class="formulario">
+                    <label for="tlf">Telefono:</label>
+                    <input type="tel" name="tlf" id="tlf" placeholder="Escriba su numero de telefono">
+                </div>
+                <div class="formulario">
+                    <label for="correo">Correo:</label>
+                    <input type="email" name="correo" id="correo" placeholder="Escriba su correo electronico">
+                </div>
+
+
+            </fieldset>
+            <fieldset class="aceptar-enviar">
+                <legend>Aceptar condiciones de privacidad</legend>
+                <div class="formulario3">
+                    <label for="privacidad">He leido la politica de privacidad</label>
+                    <input type="checkbox" name="privacidad" id="privacidad">
+                </div>
+                <div class="formulario" id="botones">
+                    <input type="submit" name="enviar" id="enviar" value="Enviar">
+                    <input type="reset" name="borrar" id="borrar" value="Borrar">
+                </div>
+            </fieldset>
+        </form>
+
+    </main>
+    <!--FOOTER-->
+    <section>
+        <h3 class="h3">Comparte</h3>
+        <div class="redeSociales">
+            <a href="#">
+                <img src="../assets/images/whatsapp-1984584_640.png" alt="whatsapp" width="50" height="50">
+            </a>
+            <a href="#">
+                <img src="../assets/images/instagram-1581266_640.jpg" alt="instagram" width="50" height="50">
+            </a>
+            <a href="#">
+                <img src="../assets/images/facebook-76658_640.png" alt="facebook" width="80" height="50">
+            </a>
+        </div>
+        <footer id="kontakt-oss">
+
+            <div class="footer">
+
+                <!--LOGO-->
+                <div class="big-box">
+                    <div class="footer-logo-container">
+                        <a href="index.html#book-behandling">
+                            <div class="logo-container">
+
+                                <div class="relax">
+                                    Relax
+                                </div>
+                                <div class="solution">
+                                    Solutions
+                                </div>
+                            </div>
+                        </a>
+                        <div class="relax-text">
+                            Øker trivselen
+                        </div>
+                    </div>
+                    <!--LOGO-->
+                    <div class="footer-kontakt-oss">
+                        <div class="kontaktBoks">Kontakt oss og prøv gratis
+                            <div class="footer-email">
+                                <a href="mailto:info.relaxsolutions@gmail.com">
+                                    info.relaxsolutions@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="copyRight">
+                &COPY; RelaxSolutions. Org.nr. 923794387
+            </div>
+        </footer>
+    </section>
+
+
+    <div>
+        <a href="https://relaxsolutions3148.setmore.com/"></a>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="../scripts/contacto.js"></script>
+    <!--<script src="./scripts/java.js"></script>
+    <script src="./scripts/json.js"></script>-->
+
+</body>
+
+</html>

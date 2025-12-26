@@ -1,0 +1,22 @@
+{
+    "noticias":[
+        {
+            "id":1,
+            "titulo": "Nueva técnica de masaje relajante",
+            "contenido": "Descubre nuestra nueva técnica de masaje que combina relajación y alivio muscular.",
+            "fecha": "2025-10-01",
+            "imagen": "./assets/images/massage-01.jpg"
+        },
+        {
+             "id":2,
+             "titulo": "Beneficios de la masoterapia en el trabajo",
+             "contenido": "La masoterapia en el lugar de trabajo mejora la productividad y reduce el estrés.",
+             "fecha": "2025-10-02",
+             "imagen": "./assets/images/knee.jpg"
+        }
+         
+    ]
+}
+
+
+

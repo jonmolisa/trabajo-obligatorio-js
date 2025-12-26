@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>RelaxSolutions</title>
+    <!--Favicon-->
+    <link rel="icon" type="image/x-ico" href="../favicon.ico">
+    <!--CSS-->
+    <link rel="stylesheet" href="../styles/styles.css">
+    <!--<link rel="stylesheet" href="../styles/presuouesto.css">-->
+    <!--cdn-Font-awesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+
+<body>
+    <!--NAV-->
+    <nav class="navigationBar" id="begynnelse">
+        <a style="float:none;" target="_blank"
+            href="https://booking.setmore.com/scheduleappointment/c32927dd-923a-499d-b5cf-c724eda77c30">
+            <div class="logo">
+                <div class="relax">
+                    Relax
+                </div>
+                <div class="solution">
+                    Solutions
+                </div>
+            </div>
+        </a>
+
+        <input class="menu-btn" type="checkbox" id="menu-btn">
+        <label class="menu-icon" for="menu-btn"><span class="nav-icon"></span></label>
+        <ul class="navigationBarList">
+            <li>
+                <a href="../index.html">inicio</a>
+            </li>
+            <li>
+                <a href="./galeria.html">Galeria</a>
+            </li>
+
+            <li>
+                <a href="#" class="activo">Presupuesto</a>
+            </li>
+
+            <li>
+                <a href="./contacto.html">Contacto</a>
+            </li>
+
+        </ul>
+    </nav>
+    <!--HEADER-->
+
+    <!--MAIN-->
+    <main class="presupuesto">
+        <form id="formulario" name="formulario" action="procesar.php" method="post">
+            <!--Datos personales-->
+            <fieldset>
+                <legend>Datos personales</legend>
+                <div class="formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="nombre" placeholder="Escriba su nombre">
+                </div>
+                <div class="formulario">
+                    <label for="apellidos">Apellidos:</label>
+                    <input type="text" name="apellidos" id="apellidos" placeholder="Escriba su apelllidos">
+                </div>
+                <div class="formulario">
+                    <label for="tlf">Telefono:</label>
+                    <input type="tel" name="tlf" id="tlf" placeholder="Escriba su numero de telefono">
+                </div>
+                <div class="formulario">
+                    <label for="correo">Correco:</label>
+                    <input type="email" name="correo" id="correo" placeholder="Escriba su correo electronico">
+                </div>
+
+
+            </fieldset>
+            <!--Tratamientos/Presupuesto-->
+            <fieldset>
+                <legend>Tratamientos/Presupuesto</legend>
+                <div class="formulario">
+                    <label for="select">Tratamientos populares</label>
+                    <select name="select" id="select">
+                        <option value="">--Selecciona un producto--</option>
+                        <option value="75">Relax: $75</option>
+                        <option value="99">Balance: $99</option>
+                        <option value="119">Deep: $119</option>
+                    </select>
+                </div>
+                <br>
+                <!--Plazo para tu reserva-->
+                <div class="formulario">
+                    <label for="fecha">Plazo para tu reserva</label>
+                    <input type="number" name="fecha" id="fecha" value="0" min="0" max="3">
+                </div>
+                <!--Añadir otro tratamiento-->
+                <div class="formulario" id="checkLabel">
+                    <p>Quiere añadir otro tratamiento?</p>
+                    <label>
+                        <input type="checkbox" id="relax" value="75">
+                        Relax $75
+                    </label>
+                    <label>
+                        <input type="checkbox" id="balance" value="99">
+                        Balance $99
+                    </label>
+                    <label>
+                        <input type="checkbox" id="deep" value="119">
+                        Deep $119
+                    </label>
+
+                </div>
+                <br>
+                <!--Presupuesto actualizado-->
+                <div class="formulario">
+                    <label for="total">Presupuesto actualizado</label>
+                    <input id="total" type="text" value="0">
+                </div>
+
+            </fieldset>
+            <!--Aceptar condiciones y enviar presupuesto-->
+            <fieldset class="aceptar-enviar">
+                <legend>Aceptar condiciones y enviar presupuesto</legend>
+                <div class="formulario3">
+                    <label for="privacidad">He leido la politica de privacidad</label>
+                    <input type="checkbox" name="privacidad" id="privacidad">
+                </div>
+                <div class="formulario" id="botones">
+                    <input type="submit" name="enviar" id="enviar" value="Enviar">
+                    <input type="reset" name="borrar" id="borrar" value="Borrar">
+                </div>
+            </fieldset>
+        </form>
+
+
+
+    </main>
+    <!--FOOTER-->
+     <section>
+        <h3 class="h3">Comparte</h3>
+        <div class="redeSociales">
+            <a href="#">
+                <img src="../assets/images/whatsapp-1984584_640.png" alt="whatsapp" width="50" height="50">
+            </a>
+            <a href="#">
+                <img src="../assets/images/instagram-1581266_640.jpg" alt="instagram" width="50" height="50">
+            </a>
+            <a href="#">
+                <img src="../assets/images/facebook-76658_640.png" alt="facebook" width="80" height="50">
+            </a>
+        </div>
+        <footer id="kontakt-oss">
+
+            <div class="footer">
+
+                <!--LOGO-->
+                <div class="big-box">
+                    <div class="footer-logo-container">
+                        <a href="index.html#book-behandling">
+                            <div class="logo-container">
+
+                                <div class="relax">
+                                    Relax
+                                </div>
+                                <div class="solution">
+                                    Solutions
+                                </div>
+                            </div>
+                        </a>
+                        <div class="relax-text">
+                            Øker trivselen
+                        </div>
+                    </div>
+                    <!--LOGO-->
+                    <div class="footer-kontakt-oss">
+                        <div class="kontaktBoks">Kontakt oss og prøv gratis
+                            <div class="footer-email">
+                                <a href="mailto:info.relaxsolutions@gmail.com">
+                                    info.relaxsolutions@gmail.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="copyRight">
+                &COPY; RelaxSolutions. Org.nr. 923794387
+            </div>
+        </footer>
+    </section>
+    <div>
+        <a href="https://relaxsolutions3148.setmore.com/"></a>
+    </div>
+    <script src="../scripts/validaform.js"></script>
+    <script src="../scripts/java.js"></script>
+
+    <script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer>
+
+    </script>
+</body>
+
+</html>

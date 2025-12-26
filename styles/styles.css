@@ -1,0 +1,1143 @@
+/**Index.html**/
+
+/****Variables/COLORES****/
+:root {
+    --primero: #143c54;
+    --segundo: #15a4bc;
+    --tercero: #eaeaea;
+    --cuarto: #252a34;
+    --title: 34px;
+    --text: 19px;
+
+}
+
+/****HTML****/
+html {
+    scroll-behavior: smooth;
+
+
+}
+
+
+/****BODY****/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffff;
+    overflow-x: hidden;
+
+}
+
+
+/****RESPONSIVE/HAMBURGGER-MENU****/
+/****LOGO/NAV****/
+.navigationBar .logo {
+    display: flex;
+    float: left;
+    margin-top: 10px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.relax {
+    font-size: xx-large;
+    color: var(--segundo);
+}
+
+.solution {
+    font-size: xx-large;
+    font-weight: bolder;
+    color: var(--primero);
+}
+
+/****END/LOGO/NAV****/
+
+/****NAV****/
+.navigationBar {
+    height: fit-content;
+    background-color: #ffff;
+    box-shadow: 1px 1px 4px 0 rgba(0, 0, 0, .2);
+    position: fixed;
+    width: 100%;
+    z-index: 1000 !important;
+}
+
+.navigationBar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+    background-color: white;
+}
+
+.navigationBar ul a {
+    font-size: 16px;
+    color: #000;
+    display: block;
+    padding: 20px;
+    border-right: 1px solid #aaa;
+    text-decoration: none;
+}
+
+.navigationBar .navigationBarList a:hover {
+    background-color: var(--primero);
+    color: var(--tercero);
+}
+
+.navigationBar .navigationBarList a.activo {
+    background-color: var(--primero);
+    color: var(--tercero);
+}
+
+.navigationBar .navigationBarList {
+    clear: both;
+    max-height: 0;
+    transition: max-height .2s ease-out;
+}
+
+.navigationBar .menu-icon {
+    padding: 28px 20px;
+    position: relative;
+    float: right;
+    cursor: pointer;
+}
+
+.navigationBar .menu-icon .nav-icon {
+    background-color: #333;
+    display: block;
+    height: 2px;
+    width: 18px;
+    position: relative;
+    transition: background .2s ease-out;
+}
+
+.navigationBar .menu-icon .nav-icon:before {
+    background: #333;
+    content: "";
+    display: block;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    transition: all .2s ease-out;
+    top: 5px;
+}
+
+.navigationBar .menu-icon .nav-icon:after {
+    background: #333;
+    content: "";
+    display: block;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    transition: all .2s ease-out;
+    top: -5px;
+}
+
+.navigationBar .menu-btn {
+    display: none;
+}
+
+.navigationBar .menu-btn:checked~.navigationBarList {
+    max-height: 400px;
+}
+
+.navigationBar .menu-btn:checked~.menu-icon .nav-icon {
+    background: transparent;
+}
+
+.navigationBar .menu-btn:checked~.menu-icon .nav-icon:before {
+    transform: rotate(-45deg);
+    top: 0;
+}
+
+.navigationBar .menu-btn:checked~.menu-icon .nav-icon:after {
+    transform: rotate(+45deg);
+    top: 0;
+}
+
+/****@MEDIA****/
+@media (min-width:851px) {
+    .navigationBar li {
+        float: left;
+    }
+
+    .navigationBar li a {
+        padding: 20px 30px;
+    }
+
+    .navigationBar .navigationBarList {
+        clear: none;
+        float: right;
+        max-height: none;
+    }
+
+    .navigationBar .menu-icon {
+        display: none;
+    }
+}
+
+/****HEADER****/
+.headerContainer {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url("../assets/images/light-ocean-wallpaper-3255634.jpg");
+    background-attachment: fixed;
+    background-position-y: 2px;
+    background-size: cover;
+}
+
+.h1p {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.h1p h1 {
+    color: #ffff;
+    margin-bottom: 30px;
+}
+
+.h1p h2 {
+    color: #ffff;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+.h1p .divelkommen {
+    font-size: xx-large;
+    color: #ffff;
+}
+
+.h1p a {
+    width: 200px;
+    height: 40px;
+    background-color: var(--primero);
+    border-radius: 30px;
+    color: #ffff;
+    border: none;
+    padding: 2px;
+    margin: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    text-align: center;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.h1p a:hover {
+    background: var(--segundo);
+}
+
+.headerP {
+    width: 380px;
+    height: fit-content;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 700px;
+}
+
+.icon-massage1 {
+    background-color: #eaeaea;
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+
+/****SECTIONS/BEDRIFT****/
+.bedrift {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.img-bedrift {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.containerBedrift {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 80px;
+}
+
+.h2-bedrift {
+    width: 300px;
+    text-align: center;
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 40px;
+
+}
+
+.fra375f {
+    width: 280px;
+    margin-bottom: 15px;
+    border: none;
+    color: #ffff;
+    border-radius: 30px;
+    font-size: 18px;
+    text-align: center;
+    overflow: hidden;
+    padding: 10px 5px;
+    text-align: center;
+    background-color: var(--segundo);
+}
+
+.textbox {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    color: var(--cuarto);
+}
+
+.kom-i-gang {
+    padding: 12px 50px;
+    margin-top: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 18px;
+    background-color: var(--primero);
+    color: #ffff;
+    text-align: center;
+    outline: none;
+    border: none;
+    transition: 0.3s;
+}
+
+.kom-i-gang:hover {
+    background-color: var(--segundo);
+}
+
+.vha-ar-bedriftmassasje {
+    /* /position: absolute; */
+    border-radius: 30px;
+    background-color: var(--primero);
+    color: #ffff;
+    text-align: center;
+    width: 650px;
+    height: fit-content;
+    overflow: hidden;
+    padding: 30px 10px;
+    letter-spacing: 1px
+}
+
+.icon-massage {
+    background-color: white;
+    padding: 3px;
+    border-radius: 50px;
+    width: 50px;
+    height: 50px;
+}
+
+.slik-fungerer {
+    color: var(--cuarto);
+    margin-top: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.slik-fungerer1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--cuarto);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.container2Bedrift {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+
+.container2Bedrift a {
+    text-decoration: none;
+}
+
+.box-bedrift {
+    border-radius: 30px;
+    background-color: var(--primero);
+    color: #ffff;
+    padding: 30px 30px 30px 30px;
+    margin: 20px;
+    overflow: hidden;
+    letter-spacing: 2px;
+    text-align: center;
+    display: flex;
+    width: fit-content;
+    /*200px*/
+    height: 10px;
+    /*fit-content*/
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.box-bedrift img {
+    margin-right: 10px;
+}
+
+.icon-locations {
+    width: 65px;
+    height: 65px;
+}
+
+.icon-booking {
+    width: 65px;
+    height: 65px;
+}
+
+.icon-task {
+    width: 55px;
+    height: 55px;
+}
+
+.icon-clock {
+    width: 55px;
+    height: 55px;
+}
+
+.img-pig-bank {
+    background-color: white;
+    border-radius: 50px;
+    width: 55px;
+    height: 55px;
+}
+
+.box-bedrift .tilby {
+    font-weight: bold;
+}
+
+.icon-therapy {
+    background-color: white;
+    border-radius: 50px;
+    width: 55px;
+    height: 55px;
+}
+
+/****SECTIONS/OM-OSS****/
+.om-oss {
+    width: 100%;
+    height: fit-content;
+    position: relative;
+    background-color: var(--primero);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.om-oss .title-omOss {
+    margin-top: 90px;
+    text-align: center;
+}
+
+.om-oss .title-omOss h2 {
+    color: var(--tercero);
+}
+
+.containe-omOss {
+    width: 100%;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.om-oss .containe-omOss .card-omOss {
+    width: 45%;
+    margin: 20px;
+    margin-bottom: 50px;
+    cursor: default;
+}
+
+.om-oss .containe-omOss .card-omOss .card-img {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.om-oss .containe-omOss .card-omOss .card-img img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss {
+
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.2s;
+    background-color: #ffff;
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss h3 {
+    font-size: 20px;
+    color: var(--cuarto);
+    margin-top: 5px;
+    transition: 0.2s;
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss .massør {
+    font-size: 18px;
+    font-weight: bolder;
+    color: var(--cuarto);
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss p {
+    font-size: 18px;
+    text-align: center;
+    line-height: 23px;
+    color: var(--cuarto);
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss:hover {
+    border: 2px solid var(--segundo);
+}
+
+.om-oss .containe-omOss .card-omOss .text-omOss h3:hover {
+    color: var(--segundo);
+}
+
+.contenedor1 {
+    padding: 20px;
+    background-color: #15a4bc;
+    border-radius: 10px;
+}
+
+/* galeria.css */
+.galeria {
+    padding-top: 150px;
+    padding-bottom: 60px;
+    width: 100%;
+    margin-bottom: 60px;
+    background-color: #143c54;
+    /*background-color: #ff6b00;*/
+}
+
+.swiper {
+    width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    min-height: 460px;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    width: 300px;
+    height: 300px;
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imge-swiper {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 40px;
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imge-swiper {
+    width: 300px;
+    height: 300px;
+}
+
+.swiper-pagination {
+    bottom: -10px !important;
+    position: relative;
+}
+
+.mySwiper {
+    position: relative;
+    /* importante */
+    z-index: 10;
+    padding-bottom: 60px !important;
+    overflow: visible !important;
+}
+
+/* Color de los puntos inactivos (los que no están seleccionados) */
+.swiper-pagination-bullet {
+    background: #ffffff !important;
+    /* blanco */
+    opacity: 0.5 !important;
+    /* un poco transparentes */
+    width: 10px !important;
+    height: 10px !important;
+}
+
+/* Color del punto activo (el de la página actual) */
+.swiper-pagination-bullet-active {
+    background: #ff6b00 !important;
+    /* naranja - cambia este color por el que quieras */
+    opacity: 1 !important;
+    transform: scale(1.3) !important;
+    /* opcional: lo hace más grande */
+}
+
+/**presupuesto.html**/
+.presupuesto {
+    padding-top: 150px;
+    display: flex;
+    justify-content: center;
+    background-color: #15a4bc;
+}
+
+
+#formulario {
+
+    width: 40%;
+    max-width: 600px;
+    min-width: 300px;
+    margin: 100px 100px;
+    padding: 20px;
+    background-color: #143c54;
+    color: white;
+    border-radius: 8px;
+}
+
+fieldset {
+    margin: 15px 0;
+    padding: 20px;
+}
+
+.formulario {
+    margin-bottom: 20px;
+    padding: 9px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: 2px solid #ccc
+}
+
+/*Tratamientos populares*/
+#select {
+    width: 100%;
+}
+
+/*Aceptar condiciones y enviar presupuesto*/
+.aceptar-enviar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#botones {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: auto;
+    margin-top: 10px;
+}
+
+#enviar,
+#borrar {
+    width: 100px;
+    /* Aumentado para mejor usabilidad */
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+#enviar {
+    background-color: #28a745;
+    /* Verde para el botón de enviar */
+    color: white;
+}
+
+#borrar {
+    background-color: #dc3545;
+    /* Rojo para el botón de borrar */
+    color: white;
+}
+
+#enviar:hover,
+#borrar:hover {
+    opacity: 0.9;
+    /* Efecto hover visual */
+}
+
+/**contacto.css**/
+#cajaMap{
+    width: 600px;
+    height: 500px;
+    background-color: rgba(255, 255, 255, 0);
+    margin-top: 100px;
+    border-radius: 10px;
+    border-style: none;
+    z-index: 10;
+    
+}
+.mapa {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+.mapa, a {
+   text-decoration: none;
+   
+}
+.mainContacto {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    background-color: #15a4bc;
+}
+
+#contacto {
+
+    width: 40%;
+    max-width: 600px;
+    min-width: 300px;
+    margin: 100px 100px;
+    padding: 20px;
+    background-color: #143c54;
+    color: white;
+    border-radius: 8px;
+}
+
+.direccion{
+    margin-top: 20px;
+    width: 300px;
+    height: 140px;
+    padding: 2px 20px 20px 20px;
+    background-color: rgb(255, 253, 253);
+    border-radius: 10px;
+}
+.direccion, p{
+    color:#143c54 ;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+
+/*PRAKTISK_INFO / Seccion externa*/
+
+
+/*bestilingen / Seccion externa*/
+
+.bestilingen {
+    padding-top: 80px;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    background-color: #15a4bc;
+}
+
+.praktisk-info {
+    border-radius: 30px;
+    background-color: var(--primero);
+    color: #ffff;
+    padding: 30px 30px 30px 30px;
+    margin: 20px;
+    overflow: hidden;
+    letter-spacing: 2px;
+    text-align: center;
+    width: 200px;
+    height: fit-content;
+
+}
+
+.containerInfo {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    margin-left: 45px;
+}
+
+/****FOOTER css****/
+.h3 {
+    text-align: center;
+    color: #143c54;
+    margin-top: 80px;
+}
+
+.redeSociales {
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 395px;
+
+}
+
+.footer-img-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: var(--cuarto);
+
+}
+
+.footer-img img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.footer-text {
+    width: 400px;
+    height: fit-content;
+    text-align: center;
+    font-size: medium;
+    font-weight: bold;
+}
+
+.relax-text {
+    color: var(--cuarto);
+    text-align: center;
+}
+
+.footer-kontakt-oss {
+    text-align: center;
+    font-weight: bolder;
+    font-size: large;
+    color: var(--cuarto);
+}
+
+.footer-kontakt-oss .kontaktBoks {
+    margin-top: 20px;
+}
+
+.footer-kontakt-oss a {
+    font-size: large;
+    text-decoration: none;
+    background: linear-gradient(to right, #15a4bc 0%, #143c54 70%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.relax-text {
+    font-size: large;
+    font-weight: bold;
+}
+
+.copyRight {
+    width: 100%;
+    height: 50px;
+    background-color: var(--primero);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--tercero);
+
+}
+
+.footer-email {
+    margin-top: 10px;
+}
+
+/****LOGO/FOOTER****/
+.footer-logo-container a {
+    text-decoration: none;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+
+/****@MEDIA-only screen and (max-width:810px)****/
+
+@media only screen and (max-width:850px) {
+
+    html {
+        width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    .navigationBarList li a {
+        font-size: 20px;
+    }
+
+    /*@MEDIA HEADER */
+
+    .headerP {
+        margin-left: 0px;
+        margin-bottom: 25px;
+
+    }
+
+    .headerP p {
+        font-size: 35px;
+        margin-right: 15px;
+    }
+
+    .icon-massage1 {
+        width: 80px;
+        height: 80px;
+        margin-left: 10px;
+    }
+
+
+    .h1p {
+        background: rgba(0, 0, 0, 0.2);
+    }
+
+    .h1p h1 {
+        font-size: 55px;
+        margin-bottom: 60px;
+    }
+
+    .h1p a {
+        padding: 5px;
+        font-size: larger;
+        margin-bottom: 50px;
+    }
+
+
+
+    /*@MEDIA BEDRIFT */
+    .h2-bedrift {
+        margin-top: 60px;
+    }
+
+    .containerBedrift {
+        flex-wrap: wrap;
+        width: 85%;
+        margin: 0 auto;
+    }
+
+    .vha-ar-bedriftmassasje {
+        margin-top: 70px;
+    }
+
+    .text-omOss {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+
+    }
+
+    /*@MEDIA OM OSS */
+    .om-oss {
+        padding-bottom: 60px;
+    }
+
+    .om-oss .containe-omOss .card-omOss {
+        width: 85%;
+
+
+    }
+
+    /*@MEDIA FOOTER*/
+
+    .footer {
+        padding-top: 40px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* @MEDIA PRAKTISK-INFO.HTML*/
+    .containerInfo {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+
+    }
+
+    #prakInfo {
+        margin-top: 70px;
+
+    }
+
+    .praktisk-info {
+        margin-top: 30px;
+
+    }
+
+    .praktisk-info {
+        width: 200px;
+        height: fit-content;
+    }
+
+
+}
+
+/* @media only screen and (max-width:590px) */
+
+@media only screen and (max-width:590px) {
+
+    html {
+        width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    .navigationBar {
+        z-index: 3;
+    }
+
+
+    .headerP {
+        width: 300px;
+    }
+
+    .headerP h1 {
+        font-size: xx-large;
+        font-weight: bold;
+    }
+
+    .h1p h2 {
+        font-size: x-large;
+        text-align: center;
+        margin: 10px 10px;
+    }
+
+    .h1p .divelkommen {
+        font-size: x-large;
+        text-align: center;
+        margin: 10px 10px;
+    }
+
+
+
+    .h1p a {
+        margin-bottom: 20px;
+    }
+
+    .icon-massage1 {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 40px;
+
+    }
+
+    .fra375f {
+        padding: 10px 5px;
+    }
+
+    .vha-ar-bedriftmassasje {
+        width: 85%;
+        margin: 0 auto;
+    }
+
+    .containerBedrift {
+        display: flex;
+
+        align-items: center;
+        flex-direction: column;
+
+
+    }
+
+    .h2-bedrift {
+        padding-top: 0px;
+        margin-bottom: 60px;
+
+    }
+
+    .box-bedrift {
+        margin: 20px auto;
+        width: 80%;
+    }
+
+    /* @MEDIA SECTION OM OSS/Descripcion*/
+    .text-omOss {
+        width: 85%;
+
+
+    }
+
+    /* @MEDIA BOOKING */
+    .book-behandling .smart-wrap .smart-forms_container-wrap .box .form-header-primary {
+        width: 85%;
+        justify-content: space-around;
+    }
+
+    .box {
+        margin: auto;
+        width: 50%;
+        height: 30%;
+
+    }
+
+    .form-header-primary img {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* @MEDIA PRAKTISK-INFO.HTML*/
+
+    .containerInfo {
+        display: flex;
+        flex-wrap: wrap;
+        margin: auto;
+        margin-bottom: 20px;
+
+    }
+
+    #prakInfo {
+        margin-top: 30px;
+    }
+
+    /* @MEDIA FOOTER*/
+    .footer {
+        padding-top: 0px;
+
+
+    }
+
+
+
+}
